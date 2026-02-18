@@ -1,16 +1,29 @@
 # expense_tracker_lanjut
 
-A new Flutter project.
+a modern expense tracking app built using Riverpod and Clean Architecture principles.
 
-## Getting Started
+✨ Features
+Add / Delete expense
+Monthly filtering
+Animated chart
+Local persistence
 
-This project is a starting point for a Flutter application.
+🏗 Architecture
+Feature-based structure
+Riverpod state management
+Repository pattern
 
-A few resources to get you started if this is your first Flutter project:
+🛠 Tech Stack
+Flutter
+Riverpod
+(Hive)
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+📸 Demo
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+![alt text](assets/GIF-2026-02-18-15-06-21.gif)
+
+
+🚀 Getting Started
+git clone https://github.com/dedymuswar/flutter-expense-tracker.git
+flutter pub get
+flutter run
